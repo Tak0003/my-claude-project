@@ -1,0 +1,5 @@
+cat > .gitignore << 'EOF'
+.claude/settings.local.json
+.credentials.json
+.env
+EOF
